@@ -1,12 +1,7 @@
 dash
 plotly
-gunicorn
-numpy
+dash-bootstrap-components
+dash-table
 pandas
-html
-sqlite3
-dcc
-register_page
-plotly.express
-dash_table
-Dash
+numpy
+gunicorn
