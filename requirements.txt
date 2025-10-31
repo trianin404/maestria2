@@ -1,0 +1,12 @@
+dash
+plotly
+gunicorn
+numpy
+pandas
+html
+sqlite3
+dcc
+register_page
+plotly.express
+dash_table
+Dash
